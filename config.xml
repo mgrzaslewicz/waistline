@@ -18,7 +18,6 @@
         <preference name="android-minSdkVersion" value="21" />
         <preference name="android-compileSdkVersion" value="36" />
         <preference name="android-targetSdkVersion" value="36" />
-        <preference name="AndroidEdgeToEdge" value="true" />
         <preference name="AndroidPersistentFileLocation" value="Compatibility" />
         <preference name="AndroidExtraFilesystems" value="files,sdcard,cache" />
         <preference name="AndroidInsecureFileModeEnabled" value="true" />
